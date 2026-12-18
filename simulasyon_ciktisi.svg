@@ -1,0 +1,120 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1250" height="520" viewBox="0 0 1250 520">
+<rect x="0" y="0" width="1250" height="520" rx="0" fill="#f2f5f9"/>
+<rect x="0" y="0" width="1250" height="76" rx="0" fill="#172f4b"/>
+<text x="27" y="33" font-family="DejaVu Sans,Arial,sans-serif" font-size="27" fill="#ffffff" font-weight="bold" text-anchor="start">CPU Çizelgeleme Simülasyonu</text>
+<text x="28" y="59" font-family="DejaVu Sans,Arial,sans-serif" font-size="17" fill="#d1e3f5" font-weight="normal" text-anchor="start">UYB207 — çalıştırılan örnek süreçlerin karşılaştırması</text>
+<rect x="22" y="92" width="320" height="402" rx="10" fill="#ffffff"/>
+<rect x="357" y="92" width="870" height="402" rx="10" fill="#ffffff"/>
+<text x="40" y="124" font-family="DejaVu Sans,Arial,sans-serif" font-size="21" fill="#172739" font-weight="bold" text-anchor="start">Süreç girdileri</text>
+<text x="40" y="160" font-family="DejaVu Sans,Arial,sans-serif" font-size="15" fill="#537087" font-weight="bold" text-anchor="start">Süreç</text>
+<text x="145" y="160" font-family="DejaVu Sans,Arial,sans-serif" font-size="15" fill="#537087" font-weight="bold" text-anchor="start">Geliş</text>
+<text x="240" y="160" font-family="DejaVu Sans,Arial,sans-serif" font-size="15" fill="#537087" font-weight="bold" text-anchor="start">CPU</text>
+<rect x="39" y="175" width="13" height="13" rx="3" fill="#2869ad"/>
+<text x="62" y="193" font-family="DejaVu Sans,Arial,sans-serif" font-size="18" fill="#172739" font-weight="bold" text-anchor="start">P1</text>
+<text x="166" y="193" font-family="DejaVu Sans,Arial,sans-serif" font-size="18" fill="#172739" font-weight="normal" text-anchor="start">0</text>
+<text x="252" y="193" font-family="DejaVu Sans,Arial,sans-serif" font-size="18" fill="#172739" font-weight="normal" text-anchor="start">5</text>
+<rect x="40" y="203" width="284" height="1" rx="0" fill="#e3e9ef"/>
+<rect x="39" y="213" width="13" height="13" rx="3" fill="#188878"/>
+<text x="62" y="231" font-family="DejaVu Sans,Arial,sans-serif" font-size="18" fill="#172739" font-weight="bold" text-anchor="start">P2</text>
+<text x="166" y="231" font-family="DejaVu Sans,Arial,sans-serif" font-size="18" fill="#172739" font-weight="normal" text-anchor="start">1</text>
+<text x="252" y="231" font-family="DejaVu Sans,Arial,sans-serif" font-size="18" fill="#172739" font-weight="normal" text-anchor="start">3</text>
+<rect x="40" y="241" width="284" height="1" rx="0" fill="#e3e9ef"/>
+<rect x="39" y="251" width="13" height="13" rx="3" fill="#b85e22"/>
+<text x="62" y="269" font-family="DejaVu Sans,Arial,sans-serif" font-size="18" fill="#172739" font-weight="bold" text-anchor="start">P3</text>
+<text x="166" y="269" font-family="DejaVu Sans,Arial,sans-serif" font-size="18" fill="#172739" font-weight="normal" text-anchor="start">2</text>
+<text x="252" y="269" font-family="DejaVu Sans,Arial,sans-serif" font-size="18" fill="#172739" font-weight="normal" text-anchor="start">8</text>
+<rect x="40" y="279" width="284" height="1" rx="0" fill="#e3e9ef"/>
+<rect x="39" y="289" width="13" height="13" rx="3" fill="#7659a8"/>
+<text x="62" y="307" font-family="DejaVu Sans,Arial,sans-serif" font-size="18" fill="#172739" font-weight="bold" text-anchor="start">P4</text>
+<text x="166" y="307" font-family="DejaVu Sans,Arial,sans-serif" font-size="18" fill="#172739" font-weight="normal" text-anchor="start">3</text>
+<text x="252" y="307" font-family="DejaVu Sans,Arial,sans-serif" font-size="18" fill="#172739" font-weight="normal" text-anchor="start">6</text>
+<rect x="40" y="317" width="284" height="1" rx="0" fill="#e3e9ef"/>
+<text x="40" y="372" font-family="DejaVu Sans,Arial,sans-serif" font-size="17" fill="#172739" font-weight="bold" text-anchor="start">Round Robin kuantumu: 2</text>
+<text x="40" y="410" font-family="DejaVu Sans,Arial,sans-serif" font-size="15" fill="#537087" font-weight="normal" text-anchor="start">Süre: zaman birimi</text>
+<text x="40" y="438" font-family="DejaVu Sans,Arial,sans-serif" font-size="15" fill="#537087" font-weight="normal" text-anchor="start">Bağlam değiştirme maliyeti: 0</text>
+<text x="378" y="125" font-family="DejaVu Sans,Arial,sans-serif" font-size="21" fill="#172739" font-weight="bold" text-anchor="start">Algoritma sonuçları ve Gantt şeması</text>
+<text x="378" y="157" font-family="DejaVu Sans,Arial,sans-serif" font-size="15" fill="#537087" font-weight="bold" text-anchor="start">Algoritma</text>
+<text x="595" y="157" font-family="DejaVu Sans,Arial,sans-serif" font-size="15" fill="#537087" font-weight="bold" text-anchor="start">Ort. bekleme</text>
+<text x="823" y="157" font-family="DejaVu Sans,Arial,sans-serif" font-size="15" fill="#537087" font-weight="bold" text-anchor="start">Ort. dönüş</text>
+<text x="1065" y="157" font-family="DejaVu Sans,Arial,sans-serif" font-size="15" fill="#537087" font-weight="bold" text-anchor="start">Ort. yanıt</text>
+<text x="379" y="184" font-family="DejaVu Sans,Arial,sans-serif" font-size="17" fill="#172739" font-weight="bold" text-anchor="start">FCFS</text>
+<text x="630" y="184" font-family="DejaVu Sans,Arial,sans-serif" font-size="18" fill="#172739" font-weight="bold" text-anchor="start">5,75</text>
+<text x="853" y="184" font-family="DejaVu Sans,Arial,sans-serif" font-size="18" fill="#172739" font-weight="bold" text-anchor="start">11,25</text>
+<text x="1093" y="184" font-family="DejaVu Sans,Arial,sans-serif" font-size="18" fill="#172739" font-weight="bold" text-anchor="start">5,75</text>
+<rect x="370" y="195" width="841" height="29" rx="3" fill="#e4f3e9"/>
+<text x="379" y="215" font-family="DejaVu Sans,Arial,sans-serif" font-size="17" fill="#172739" font-weight="bold" text-anchor="start">SJF</text>
+<text x="630" y="215" font-family="DejaVu Sans,Arial,sans-serif" font-size="18" fill="#172739" font-weight="bold" text-anchor="start">5,25</text>
+<text x="853" y="215" font-family="DejaVu Sans,Arial,sans-serif" font-size="18" fill="#172739" font-weight="bold" text-anchor="start">10,75</text>
+<text x="1093" y="215" font-family="DejaVu Sans,Arial,sans-serif" font-size="18" fill="#172739" font-weight="bold" text-anchor="start">5,25</text>
+<text x="379" y="246" font-family="DejaVu Sans,Arial,sans-serif" font-size="17" fill="#172739" font-weight="bold" text-anchor="start">Round Robin</text>
+<text x="630" y="246" font-family="DejaVu Sans,Arial,sans-serif" font-size="18" fill="#172739" font-weight="bold" text-anchor="start">9,75</text>
+<text x="853" y="246" font-family="DejaVu Sans,Arial,sans-serif" font-size="18" fill="#172739" font-weight="bold" text-anchor="start">15,25</text>
+<text x="1093" y="246" font-family="DejaVu Sans,Arial,sans-serif" font-size="18" fill="#172739" font-weight="bold" text-anchor="start">2,00</text>
+<text x="378" y="304" font-family="DejaVu Sans,Arial,sans-serif" font-size="17" fill="#172739" font-weight="bold" text-anchor="start">FCFS</text>
+<rect x="485.0" y="282" width="163.39" height="31" rx="2" fill="#2869ad"/>
+<text x="567.0454545454545" y="303" font-family="DejaVu Sans,Arial,sans-serif" font-size="13" fill="white" font-weight="bold" text-anchor="middle">P1</text>
+<rect x="649.09" y="282" width="97.75" height="31" rx="2" fill="#188878"/>
+<text x="698.3181818181819" y="303" font-family="DejaVu Sans,Arial,sans-serif" font-size="13" fill="white" font-weight="bold" text-anchor="middle">P2</text>
+<rect x="747.55" y="282" width="261.85" height="31" rx="2" fill="#b85e22"/>
+<text x="878.8181818181818" y="303" font-family="DejaVu Sans,Arial,sans-serif" font-size="13" fill="white" font-weight="bold" text-anchor="middle">P3</text>
+<rect x="1010.09" y="282" width="196.21" height="31" rx="2" fill="#7659a8"/>
+<text x="1108.5454545454545" y="303" font-family="DejaVu Sans,Arial,sans-serif" font-size="13" fill="white" font-weight="bold" text-anchor="middle">P4</text>
+<text x="485.0" y="329" font-family="DejaVu Sans,Arial,sans-serif" font-size="12" fill="#53677a" font-weight="normal" text-anchor="middle">0</text>
+<text x="649.0909090909091" y="329" font-family="DejaVu Sans,Arial,sans-serif" font-size="12" fill="#53677a" font-weight="normal" text-anchor="middle">5</text>
+<text x="747.5454545454545" y="329" font-family="DejaVu Sans,Arial,sans-serif" font-size="12" fill="#53677a" font-weight="normal" text-anchor="middle">8</text>
+<text x="1010.0909090909091" y="329" font-family="DejaVu Sans,Arial,sans-serif" font-size="12" fill="#53677a" font-weight="normal" text-anchor="middle">16</text>
+<text x="1207.0" y="329" font-family="DejaVu Sans,Arial,sans-serif" font-size="12" fill="#53677a" font-weight="normal" text-anchor="middle">22</text>
+<text x="378" y="364" font-family="DejaVu Sans,Arial,sans-serif" font-size="17" fill="#172739" font-weight="bold" text-anchor="start">SJF</text>
+<rect x="485.0" y="342" width="163.39" height="31" rx="2" fill="#2869ad"/>
+<text x="567.0454545454545" y="363" font-family="DejaVu Sans,Arial,sans-serif" font-size="13" fill="white" font-weight="bold" text-anchor="middle">P1</text>
+<rect x="649.09" y="342" width="97.75" height="31" rx="2" fill="#188878"/>
+<text x="698.3181818181819" y="363" font-family="DejaVu Sans,Arial,sans-serif" font-size="13" fill="white" font-weight="bold" text-anchor="middle">P2</text>
+<rect x="747.55" y="342" width="196.21" height="31" rx="2" fill="#7659a8"/>
+<text x="846.0" y="363" font-family="DejaVu Sans,Arial,sans-serif" font-size="13" fill="white" font-weight="bold" text-anchor="middle">P4</text>
+<rect x="944.45" y="342" width="261.85" height="31" rx="2" fill="#b85e22"/>
+<text x="1075.7272727272727" y="363" font-family="DejaVu Sans,Arial,sans-serif" font-size="13" fill="white" font-weight="bold" text-anchor="middle">P3</text>
+<text x="485.0" y="389" font-family="DejaVu Sans,Arial,sans-serif" font-size="12" fill="#53677a" font-weight="normal" text-anchor="middle">0</text>
+<text x="649.0909090909091" y="389" font-family="DejaVu Sans,Arial,sans-serif" font-size="12" fill="#53677a" font-weight="normal" text-anchor="middle">5</text>
+<text x="747.5454545454545" y="389" font-family="DejaVu Sans,Arial,sans-serif" font-size="12" fill="#53677a" font-weight="normal" text-anchor="middle">8</text>
+<text x="944.4545454545455" y="389" font-family="DejaVu Sans,Arial,sans-serif" font-size="12" fill="#53677a" font-weight="normal" text-anchor="middle">14</text>
+<text x="1207.0" y="389" font-family="DejaVu Sans,Arial,sans-serif" font-size="12" fill="#53677a" font-weight="normal" text-anchor="middle">22</text>
+<text x="378" y="424" font-family="DejaVu Sans,Arial,sans-serif" font-size="17" fill="#172739" font-weight="bold" text-anchor="start">RR</text>
+<rect x="485.0" y="402" width="64.94" height="31" rx="2" fill="#2869ad"/>
+<text x="517.8181818181819" y="423" font-family="DejaVu Sans,Arial,sans-serif" font-size="13" fill="white" font-weight="bold" text-anchor="middle">P1</text>
+<rect x="550.64" y="402" width="64.94" height="31" rx="2" fill="#188878"/>
+<text x="583.4545454545455" y="423" font-family="DejaVu Sans,Arial,sans-serif" font-size="13" fill="white" font-weight="bold" text-anchor="middle">P2</text>
+<rect x="616.27" y="402" width="64.94" height="31" rx="2" fill="#b85e22"/>
+<text x="649.0909090909091" y="423" font-family="DejaVu Sans,Arial,sans-serif" font-size="13" fill="white" font-weight="bold" text-anchor="middle">P3</text>
+<rect x="681.91" y="402" width="64.94" height="31" rx="2" fill="#2869ad"/>
+<text x="714.7272727272727" y="423" font-family="DejaVu Sans,Arial,sans-serif" font-size="13" fill="white" font-weight="bold" text-anchor="middle">P1</text>
+<rect x="747.55" y="402" width="64.94" height="31" rx="2" fill="#7659a8"/>
+<text x="780.3636363636364" y="423" font-family="DejaVu Sans,Arial,sans-serif" font-size="13" fill="white" font-weight="bold" text-anchor="middle">P4</text>
+<rect x="813.18" y="402" width="32.12" height="31" rx="2" fill="#188878"/>
+<text x="829.5909090909091" y="423" font-family="DejaVu Sans,Arial,sans-serif" font-size="13" fill="white" font-weight="bold" text-anchor="middle">P2</text>
+<rect x="846.0" y="402" width="64.94" height="31" rx="2" fill="#b85e22"/>
+<text x="878.8181818181819" y="423" font-family="DejaVu Sans,Arial,sans-serif" font-size="13" fill="white" font-weight="bold" text-anchor="middle">P3</text>
+<rect x="911.64" y="402" width="32.12" height="31" rx="2" fill="#2869ad"/>
+<text x="928.0454545454546" y="423" font-family="DejaVu Sans,Arial,sans-serif" font-size="13" fill="white" font-weight="bold" text-anchor="middle">P1</text>
+<rect x="944.45" y="402" width="64.94" height="31" rx="2" fill="#7659a8"/>
+<text x="977.2727272727274" y="423" font-family="DejaVu Sans,Arial,sans-serif" font-size="13" fill="white" font-weight="bold" text-anchor="middle">P4</text>
+<rect x="1010.09" y="402" width="64.94" height="31" rx="2" fill="#b85e22"/>
+<text x="1042.909090909091" y="423" font-family="DejaVu Sans,Arial,sans-serif" font-size="13" fill="white" font-weight="bold" text-anchor="middle">P3</text>
+<rect x="1075.73" y="402" width="64.94" height="31" rx="2" fill="#7659a8"/>
+<text x="1108.5454545454545" y="423" font-family="DejaVu Sans,Arial,sans-serif" font-size="13" fill="white" font-weight="bold" text-anchor="middle">P4</text>
+<rect x="1141.36" y="402" width="64.94" height="31" rx="2" fill="#b85e22"/>
+<text x="1174.1818181818182" y="423" font-family="DejaVu Sans,Arial,sans-serif" font-size="13" fill="white" font-weight="bold" text-anchor="middle">P3</text>
+<text x="485.0" y="449" font-family="DejaVu Sans,Arial,sans-serif" font-size="12" fill="#53677a" font-weight="normal" text-anchor="middle">0</text>
+<text x="550.6363636363636" y="449" font-family="DejaVu Sans,Arial,sans-serif" font-size="12" fill="#53677a" font-weight="normal" text-anchor="middle">2</text>
+<text x="616.2727272727273" y="449" font-family="DejaVu Sans,Arial,sans-serif" font-size="12" fill="#53677a" font-weight="normal" text-anchor="middle">4</text>
+<text x="681.9090909090909" y="449" font-family="DejaVu Sans,Arial,sans-serif" font-size="12" fill="#53677a" font-weight="normal" text-anchor="middle">6</text>
+<text x="747.5454545454545" y="449" font-family="DejaVu Sans,Arial,sans-serif" font-size="12" fill="#53677a" font-weight="normal" text-anchor="middle">8</text>
+<text x="813.1818181818182" y="449" font-family="DejaVu Sans,Arial,sans-serif" font-size="12" fill="#53677a" font-weight="normal" text-anchor="middle">10</text>
+<text x="846.0" y="449" font-family="DejaVu Sans,Arial,sans-serif" font-size="12" fill="#53677a" font-weight="normal" text-anchor="middle">11</text>
+<text x="911.6363636363637" y="449" font-family="DejaVu Sans,Arial,sans-serif" font-size="12" fill="#53677a" font-weight="normal" text-anchor="middle">13</text>
+<text x="944.4545454545455" y="449" font-family="DejaVu Sans,Arial,sans-serif" font-size="12" fill="#53677a" font-weight="normal" text-anchor="middle">14</text>
+<text x="1010.0909090909091" y="449" font-family="DejaVu Sans,Arial,sans-serif" font-size="12" fill="#53677a" font-weight="normal" text-anchor="middle">16</text>
+<text x="1075.7272727272727" y="449" font-family="DejaVu Sans,Arial,sans-serif" font-size="12" fill="#53677a" font-weight="normal" text-anchor="middle">18</text>
+<text x="1141.3636363636365" y="449" font-family="DejaVu Sans,Arial,sans-serif" font-size="12" fill="#53677a" font-weight="normal" text-anchor="middle">20</text>
+<text x="1207.0" y="449" font-family="DejaVu Sans,Arial,sans-serif" font-size="12" fill="#53677a" font-weight="normal" text-anchor="middle">22</text>
+<text x="378" y="480" font-family="DejaVu Sans,Arial,sans-serif" font-size="15" fill="#315c47" font-weight="bold" text-anchor="start">En düşük ort. bekleme: SJF (5,25)   •   En düşük ort. yanıt: Round Robin (2,00)</text>
+</svg>
